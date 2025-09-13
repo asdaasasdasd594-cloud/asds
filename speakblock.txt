@@ -1,0 +1,7 @@
+insulto
+spam
+estafa
+scam
+hack
+phishing
+# ...etc...
